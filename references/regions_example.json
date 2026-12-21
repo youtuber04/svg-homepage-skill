@@ -1,0 +1,29 @@
+{
+  "size": [1530, 2370],
+  "off": "assets/img/hero/bld-off_dusk.webp",
+  "on": "assets/img/hero/bld-on_night.webp",
+  "shapes": {
+    "cafe": [140, 1660, 1280, 500],
+    "den": "237,1311 1413,1453 1413,1727 237,1649",
+    "denIn": "267,1337 1391,1473 1391,1697 267,1623",
+    "han": "247,1024 1400,1204 1400,1360 247,1213",
+    "hanIn": "420,1073 1280,1193 1280,1333 420,1220",
+    "yt": "407,813 1280,953 1280,1093 407,960",
+    "roof": "413,470 587,254 1131,403 1131,667 587,537 427,610"
+  },
+  "night_hide": ["cafe", "den", "han", "yt", "roof"],
+  "lights": [
+    {"id": "cafe", "show": ["cafe"]},
+    {"id": "den-frame", "show": ["den"], "hide": ["denIn"]},
+    {"id": "den-logo", "show": [[370, 1300, 160, 440]], "clip": "denIn"},
+    {"id": "den-mi", "show": [[530, 1300, 98, 440]], "clip": "denIn"},
+    {"id": "den-so", "show": [[628, 1300, 127, 440]], "clip": "denIn"},
+    {"id": "den-chi", "show": [[755, 1300, 100, 440]], "clip": "denIn"},
+    {"id": "den-gwa", "show": [[855, 1300, 110, 440]], "clip": "denIn"},
+    {"id": "den-rest", "show": ["denIn"], "hide": [[370, 1300, 595, 440]]},
+    {"id": "han-frame", "show": ["han"], "hide": ["hanIn"]},
+    {"id": "han-in", "show": ["hanIn"]},
+    {"id": "yt", "show": ["yt"]},
+    {"id": "roof", "show": ["roof"]}
+  ]
+}

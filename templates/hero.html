@@ -1,0 +1,38 @@
+  <!-- 첫 화면: 대로변 빌딩 한 채 (Google Flow · Nano Banana 3 → SVG 마스크로 층마다 점등) -->
+  <section class="hero" id="hero" aria-label="신명간판 소개">
+    <div class="hero__stage">
+      <div class="hero__backdrop" aria-hidden="true">
+        <img class="bd bd--dusk" src="assets/img/hero/bld-off_dusk-blur.webp" alt="">
+        <img class="bd bd--night" src="assets/img/hero/bld-on_night-blur.webp" alt="">
+      </div>
+      <svg class="bld" id="bld" viewBox="0 0 1530 2370" aria-hidden="true">
+        <defs>
+          <mask id="m-night" maskUnits="userSpaceOnUse" x="0" y="0" width="1530" height="2370"><rect width="1530" height="2370" fill="#fff"/><rect x="140" y="1660" width="1280" height="500" fill="#000"/><polygon points="237,1311 1413,1453 1413,1727 237,1649" fill="#000"/><polygon points="247,1024 1400,1204 1400,1360 247,1213" fill="#000"/><polygon points="407,813 1280,953 1280,1093 407,960" fill="#000"/><polygon points="413,470 587,254 1131,403 1131,667 587,537 427,610" fill="#000"/></mask><mask id="m-cafe"><rect x="140" y="1660" width="1280" height="500" fill="#fff"/></mask><mask id="m-den-frame"><polygon points="237,1311 1413,1453 1413,1727 237,1649" fill="#fff"/><polygon points="267,1337 1391,1473 1391,1697 267,1623" fill="#000"/></mask><mask id="m-den-logo"><rect x="370" y="1300" width="160" height="440" fill="#fff"/></mask><mask id="m-den-mi"><rect x="530" y="1300" width="98" height="440" fill="#fff"/></mask><mask id="m-den-so"><rect x="628" y="1300" width="127" height="440" fill="#fff"/></mask><mask id="m-den-chi"><rect x="755" y="1300" width="100" height="440" fill="#fff"/></mask><mask id="m-den-gwa"><rect x="855" y="1300" width="110" height="440" fill="#fff"/></mask><mask id="m-den-rest"><polygon points="267,1337 1391,1473 1391,1697 267,1623" fill="#fff"/><rect x="370" y="1300" width="160" height="440" fill="#000"/><rect x="530" y="1300" width="98" height="440" fill="#000"/><rect x="628" y="1300" width="127" height="440" fill="#000"/><rect x="755" y="1300" width="100" height="440" fill="#000"/><rect x="855" y="1300" width="110" height="440" fill="#000"/></mask><mask id="m-han-frame"><polygon points="247,1024 1400,1204 1400,1360 247,1213" fill="#fff"/><polygon points="420,1073 1280,1193 1280,1333 420,1220" fill="#000"/></mask><mask id="m-han-in"><polygon points="420,1073 1280,1193 1280,1333 420,1220" fill="#fff"/></mask><mask id="m-yt"><polygon points="407,813 1280,953 1280,1093 407,960" fill="#fff"/></mask><mask id="m-roof"><polygon points="413,470 587,254 1131,403 1131,667 587,537 427,610" fill="#fff"/></mask><mask id="m-signs"><rect x="140" y="1660" width="1280" height="500" fill="#fff"/><polygon points="237,1311 1413,1453 1413,1727 237,1649" fill="#fff"/><polygon points="247,1024 1400,1204 1400,1360 247,1213" fill="#fff"/><polygon points="407,813 1280,953 1280,1093 407,960" fill="#fff"/><polygon points="413,470 587,254 1131,403 1131,667 587,537 427,610" fill="#fff"/></mask><clipPath id="c-den-in"><polygon points="267,1337 1391,1473 1391,1697 267,1623"/></clipPath>
+        </defs>
+        <image href="assets/img/hero/bld-off_dusk.webp" width="1530" height="2370"/>
+        <g class="night" mask="url(#m-night)"><image href="assets/img/hero/bld-on_night.webp" width="1530" height="2370"/></g>
+        <rect class="dim" width="1530" height="2370" mask="url(#m-signs)"/>
+        <g class="lt" data-l="cafe" mask="url(#m-cafe)"><image href="assets/img/hero/bld-on_night.webp" width="1530" height="2370"/></g><g class="lt" data-l="den-frame" mask="url(#m-den-frame)"><image href="assets/img/hero/bld-on_night.webp" width="1530" height="2370"/></g><g class="lt" data-l="den-logo" mask="url(#m-den-logo)" clip-path="url(#c-den-in)"><image href="assets/img/hero/bld-on_night.webp" width="1530" height="2370"/></g><g class="lt" data-l="den-mi" mask="url(#m-den-mi)" clip-path="url(#c-den-in)"><image href="assets/img/hero/bld-on_night.webp" width="1530" height="2370"/></g><g class="lt" data-l="den-so" mask="url(#m-den-so)" clip-path="url(#c-den-in)"><image href="assets/img/hero/bld-on_night.webp" width="1530" height="2370"/></g><g class="lt" data-l="den-chi" mask="url(#m-den-chi)" clip-path="url(#c-den-in)"><image href="assets/img/hero/bld-on_night.webp" width="1530" height="2370"/></g><g class="lt" data-l="den-gwa" mask="url(#m-den-gwa)" clip-path="url(#c-den-in)"><image href="assets/img/hero/bld-on_night.webp" width="1530" height="2370"/></g><g class="lt" data-l="den-rest" mask="url(#m-den-rest)"><image href="assets/img/hero/bld-on_night.webp" width="1530" height="2370"/></g><g class="lt" data-l="han-frame" mask="url(#m-han-frame)"><image href="assets/img/hero/bld-on_night.webp" width="1530" height="2370"/></g><g class="lt" data-l="han-in" mask="url(#m-han-in)"><image href="assets/img/hero/bld-on_night.webp" width="1530" height="2370"/></g><g class="lt" data-l="yt" mask="url(#m-yt)"><image href="assets/img/hero/bld-on_night.webp" width="1530" height="2370"/></g><g class="lt" data-l="roof" mask="url(#m-roof)"><image href="assets/img/hero/bld-on_night.webp" width="1530" height="2370"/></g>
+      </svg>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="hero__copy">
+        <div class="cap cap--main is-on" data-cap="0">
+          <h1 class="hero__title">가게가 먼저 보이는 간판</h1>
+          <p class="hero__lead hero__lead--one">상담, 제작, 설치 직접합니다.</p>
+          <a class="btn" href="tel:{{PHONE}}">전화 상담 {{PHONE_TEXT}}</a>
+        </div>
+        <div class="cap cap--tag" data-cap="1"><p class="tag"><b>1층</b> 카페 간판</p></div>
+        <div class="cap cap--tag" data-cap="2"><p class="tag"><b>2층</b> 채널간판</p><p class="tag__sub">글자 하나하나에 LED가 들어가 따로 빛나는 입체 간판</p></div>
+        <div class="cap cap--tag" data-cap="3"><p class="tag"><b>3층</b> 전면 프레임 간판</p><p class="tag__sub">전통 문양 테두리부터 은은하게 켜집니다</p></div>
+        <div class="cap cap--tag" data-cap="4"><p class="tag"><b>4층</b> 로고 간판</p><p class="tag__sub">로고와 글자가 한 번에 켜지는 간판</p></div>
+        <div class="cap cap--tag" data-cap="5"><p class="tag"><b>옥상</b> 대형 간판</p><p class="tag__sub">멀리서도 보이는 상자형 옥상 광고판</p></div>
+        <div class="cap cap--main" data-cap="6">
+          <p class="hero__title hero__title--sm">도시 어디서나 보이게</p>
+          <a class="btn" href="tel:{{PHONE}}">전화 상담 {{PHONE_TEXT}}</a>
+        </div>
+      </div>
+      <p class="hero__hint" aria-hidden="true">아래로 내려 보세요</p>
+    </div>
+  </section>
+

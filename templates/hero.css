@@ -1,0 +1,32 @@
+/* ───────── 첫 화면: 빌딩 한 채, 층마다 점등 ───────── */
+.hero { position: relative; height: 900vh; }
+.hero__stage { position: sticky; top: 0; height: 100vh; height: 100dvh; overflow: hidden; background: #0a1220; }
+.hero__backdrop { position: absolute; inset: -40px; }
+.bd { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(24px) brightness(0.7); }
+.bd--night { opacity: 0; }
+.bld { position: absolute; left: 0; top: 0; width: 1530px; height: 2370px; transform-origin: 0 0; will-change: transform; display: block; }
+.night { opacity: 0; }
+.dim { fill: #0b1426; opacity: 0; }
+.lt { opacity: 0; }
+.lt.is-on { opacity: 1; }
+.hero__shade { position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(6,17,28,0.35) 0%, rgba(6,17,28,0) 18%, rgba(6,17,28,0) 55%, rgba(6,17,28,0.75) 100%); }
+.hero__copy { position: absolute; inset: 0; pointer-events: none; z-index: 5; display: grid;
+  align-items: end; justify-items: center; padding: 0 24px clamp(40px, 8vh, 90px); text-align: center; }
+.cap { grid-area: 1 / 1; display: flex; flex-direction: column; align-items: center;
+  opacity: 0; transform: translateY(24px); visibility: hidden;
+  transition: opacity 450ms var(--ease), transform 450ms var(--ease), visibility 0s linear 450ms; }
+.cap.is-on { opacity: 1; transform: none; visibility: visible; transition: opacity 450ms var(--ease), transform 450ms var(--ease), visibility 0s; }
+.cap > * { pointer-events: auto; }
+.cap--tag { justify-self: start; align-items: flex-start; text-align: left; padding-left: clamp(0px, 3vw, 48px); }
+.tag { margin: 0; font-size: clamp(1.5rem, 3vw, 2.4rem); font-weight: 800; color: #fff; letter-spacing: -0.03em; text-shadow: 0 2px 18px rgba(0,0,0,0.7); }
+.tag b { color: var(--amber); margin-right: 0.35em; }
+.tag__sub { margin: 8px 0 0; font-size: clamp(0.95rem, 1.4vw, 1.1rem); color: #dfe7ee; text-shadow: 0 2px 12px rgba(0,0,0,0.8); }
+.hero__title { margin: 0; font-size: clamp(2.6rem, 6.8vw, 6.4rem); line-height: 1; letter-spacing: -0.05em; font-weight: 850; color: #fff; text-shadow: 0 4px 30px rgba(0,0,0,0.6); text-wrap: balance; }
+.hero__title--sm { font-size: clamp(2rem, 4.6vw, 4.2rem); line-height: 1.12; margin-bottom: 24px; }
+.h2 { text-wrap: balance; }
+.hero__lead { margin: 18px 0 28px; font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: #e3ebf1; text-shadow: 0 2px 14px rgba(0,0,0,0.7); }
+.hero__lead--one { white-space: nowrap; }
+.hero__hint { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 5; margin: 0;
+  font-size: var(--text-sm); color: rgba(255,255,255,0.75); transition: opacity 300ms var(--ease); }
+
